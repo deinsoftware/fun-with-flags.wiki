@@ -6,6 +6,7 @@
 - create event
   - event local information
   - list of countries
+  - date is optional
 - show user events
 - edit event
 - show the event with a slug
