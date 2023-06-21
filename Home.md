@@ -1,6 +1,7 @@
-# Meet
+# Links
 
-https://meet.google.com/fgv-hnuj-pud
+- [Google Meets](https://meet.google.com/fgv-hnuj-pud)
+- [Figma Mockups](https://www.figma.com/file/LkViQRZ89WA1sRTMfnmnSb/fun-with-flags?type=design&node-id=0%3A1&t=sOWiwwe6A8PIi2fr-1)
 
 # Daily
 
@@ -36,21 +37,7 @@ https://css-tricks.com/simple-social-sharing-links/
 # Stack
 
 - figma (mockups) 
-  - https://www.figma.com/file/LkViQRZ89WA1sRTMfnmnSb/fun-with-flags?type=design&node-id=0%3A1&t=sOWiwwe6A8PIi2fr-1
-- monorepo
 - mongo  
-- node (express+mongoose)  
+- node (express + mongoose)  
 - CSS (responsive mobile-first + desktop)
-- next  
-
-# Table
-
-- slug  
-- URL  
-- event name
-- lang
-- date time (GMT-0)
-- country  
-- country list  
-- mail
-- edit-slug
+- nextjs  
