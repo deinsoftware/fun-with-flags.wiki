@@ -4,18 +4,24 @@
 
 - users management
 - create event
+  - event local information
+  - list of countries
 - show user events
 - edit event
-- show event with an slug
+- show the event with a slug
 - share the event on Twitter
 - i18n on names and forms
+- mobile-first design
+- desktop compatibility
+- mongo DB for users and event
 
 # Should have
 
-> Requirements labeled as Should have been important but not necessary for delivery in the current delivery timebox. While should have requirements can be as important as Must have, they are often not as time-critical or there may be another way to satisfy the requirement so that it can be held back until a future delivery timebox.
+> Requirements labeled as Should have been important but not necessary for delivery in the current delivery timebox. While should-have requirements can be as important as Must have, they are often not as time-critical or there may be another way to satisfy the requirement so that it can be held back until a future delivery timebox.
 
 - light theme
 - dark theme
+- user events image (cloudinary?)
 
 # Could have
 
