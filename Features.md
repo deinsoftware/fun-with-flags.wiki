@@ -25,6 +25,7 @@
 - show user events
 - light theme
 - user events image (Cloudinary?)
+- unit testing
 
 # Could have
 
