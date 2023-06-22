@@ -2,13 +2,12 @@
 
 > Requirements labeled as Must have been critical to the current delivery timebox in order for it to be a success. If even one Must have requirement is not included, the project delivery should be considered a failure (note: requirements can be downgraded from Must have, by agreement with all relevant stakeholders; for example, when new requirements are deemed more important). MUST can also be considered an [acronym](https://en.wikipedia.org/wiki/Acronym) for the Minimum Usable Subset.
 
-- users management
+
 - create event
   - event local information
   - list of countries
   - date is optional
 - show user events
-- edit event
 - show the event with a slug
 - share the event on Twitter
 - i18n on names and forms
@@ -20,6 +19,9 @@
 
 > Requirements labeled as Should have been important but not necessary for delivery in the current delivery timebox. While should-have requirements can be as important as Must have, they are often not as time-critical or there may be another way to satisfy the requirement so that it can be held back until a future delivery timebox.
 
+- users management
+- edit event
+- delete event
 - light theme
 - dark theme
 - user events image (cloudinary?)
