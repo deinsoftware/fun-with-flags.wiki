@@ -3,7 +3,7 @@
 > Requirements labeled as Must have been critical to the current delivery timebox in order for it to be a success. If even one Must have requirement is not included, the project delivery should be considered a failure (note: requirements can be downgraded from Must have, by agreement with all relevant stakeholders; for example, when new requirements are deemed more important). MUST can also be considered an [acronym](https://en.wikipedia.org/wiki/Acronym) for the Minimum Usable Subset.
 
 
-- create event (no login required)
+- [ ] create event (no login required)
   - event local information
   - list of countries
   - date is optional
