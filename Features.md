@@ -13,6 +13,7 @@
 - show the event with a slug (login required)
 - i18n on names and forms (labels + placeholders)
 - mongo DB for users and event
+- google login provider
 
 # Should have
 
