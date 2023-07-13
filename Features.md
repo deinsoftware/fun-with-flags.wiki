@@ -4,37 +4,37 @@
 
 
 - [ ] create event (no login required)
-  - event local information
-  - list of countries
-  - date is optional
-- share the event on Twitter (no login required)
-- dark theme
-- mobile-first design
-- show the event with a slug (login required)
-- i18n on names and forms (labels + placeholders)
-- mongo DB for users and event
-- google login provider
+  - [ ] event local information
+  - [ ] list of countries
+  - [ ] date is optional
+- [ ] share the event on Twitter (no login required)
+- [ ] dark theme
+- [ ] mobile-first design
+- [ ] show the event with a slug (login required)
+- [ ] i18n on names and forms (labels + placeholders)
+- [ ] mongo DB for users and event
+- [ ] google login provider
 
 # Should have
 
 > Requirements labeled as Should have been important but not necessary for delivery in the current delivery timebox. While should-have requirements can be as important as Must have, they are often not as time-critical or there may be another way to satisfy the requirement so that it can be held back until a future delivery timebox.
 
-- desktop compatibility
-- users management
-- edit event
-- delete event
-- show user events
-- light theme
-- user events image (Cloudinary?)
-- unit testing
+- [ ] desktop compatibility
+- [ ] users management
+- [ ] edit event
+- [ ] delete event
+- [ ] show user events
+- [ ] light theme
+- [ ] user events image (Cloudinary?)
+- [ ] unit testing
 
 # Could have
 
 > Requirements labeled as Could have been desirable but not necessary and could improve the user experience or customer satisfaction for a bit of development cost. These will typically be included if time and resources permit.
 
-- home page with all events
-- filter options for events
-- share the event on LinkedIn
+- [ ] home page with all events
+- [ ] filter options for events
+- [ ] share the event on LinkedIn
 
 # Won't have (this time)
 
