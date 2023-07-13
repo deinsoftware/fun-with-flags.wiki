@@ -27,6 +27,7 @@
 - [ ] light theme
 - [ ] user events image (Cloudinary?)
 - [ ] unit testing
+- [ ] login with another providers
 
 # Could have
 
