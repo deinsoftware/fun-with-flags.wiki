@@ -35,6 +35,7 @@
 
 - https://blog.logrocket.com/managing-full-stack-monorepo-pnpm/  
 - https://css-tricks.com/simple-social-sharing-links/
+- https://uxdesign.cc/atomic-design-2022-what-we-can-learn-from-eames-and-other-design-giants-4d8e2f579daa
 - [Choose a License](https://choosealicense.com/licenses/)
 
 # Stack
