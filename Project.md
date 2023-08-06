@@ -4,7 +4,7 @@ La conversión de fechas y horas pueden llegar a ser bastante complejas. Cuando 
 
 El proyecto **Fun with Flags** consiste en crear una utilidad web que permita a los usuarios compartir fácilmente sus eventos en redes sociales, indicando la fecha y hora del evento y escogiendo las diferentes zonas horarias o países, para que la aplicación automáticamente calcule los horarios y fechas para las locaciones seleccionadas. 
 
-Al finalizar la configuración del evento, podrá compartirlo facilmente a redes sociales o copiar la información.
+Al finalizar la configuración del evento, podrá compartirlo fácilmente a redes sociales o copiar la información.
 
 Todo ese proceso se puede realizar sin necesidad de registrarse como usuario, sin embargo, quienes deseen crear uno podrán acceder a funcionalidades adicionales como:
 
@@ -25,7 +25,7 @@ La aplicación le entregará como resultado un mensaje predefinido que puede usa
 ```
 Lanzamiento de Fun with Flags
 
-La forma mas fácil y rápida para compartir tus eventos con el mundo.  
+La forma más fácil y rápida para compartir tus eventos con el mundo.  
 
 📅 2023-08-05 19:22 (GMT-5) 🇨🇴
 
@@ -47,7 +47,7 @@ La forma mas fácil y rápida para compartir tus eventos con el mundo.
 
 ---
 
-# El alcance del proyecto: Minimun Viable Product (MVP)
+# El alcance del proyecto (MVP)
 
 Nuestro proyecto contará con varias etapas que se describen a profundidad en la lista de [Features](https://github.com/deinsoftware/fun-with-flags/wiki/Features) que hemos establecido como ruta de trabajo. Sin embargo, el alcance como MVP debe incluir las siguientes características.
 
@@ -74,7 +74,7 @@ Bajo esta premisa la persona que use nuestra aplicación podrá simplificar la d
 - Figma (Mockups / Diseño)
 - Mongo (Base de Datos)
 - Prisma (ORM)
-- Next.js (Full stack Framework)
+- Next.js (Full Stack Framework)
 - CSS Vanilla (con PostCSS)
-- Backlog / Kanban (Github Projects)
-- CI/CD (Github Actions / Vercel)
+- Backlog / Kanban (GitHub Projects)
+- CI/CD (GitHub Actions / Vercel)
