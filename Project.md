@@ -18,6 +18,12 @@ La conversión de fechas y horas pueden llegar a ser bastante complejas. Cuando 
 Con nuestra aplicación los usuarios pueden configurar un evento con los datos de su país y luego puede proceder a seleccionar una lista de países y zonas horarias que le gustaría incluir al compartir su mensaje en redes sociales. La aplicación le entregara como resultado un template que puede usar como post para compartir su evento de forma rápida y amigable.
 
 ```
+Título del evento
+
+Una corta descripción del evento o detalles.
+
+🔗 [https://youtube.com/evento](https://youtube.com/evento)
+
 2023-08-05
 14:22 (GMT-10) 🇨🇰
 15:22 (HADT) 🇺🇸
@@ -28,6 +34,8 @@ Con nuestra aplicación los usuarios pueden configurar un evento con los datos d
 2023-08-06
 02:22 (GMT+2) 🇪🇸
 09:22 (GMT+9) 🇯🇵
+
+#tag-evento #programacion #paises
 ```
 
 ---
