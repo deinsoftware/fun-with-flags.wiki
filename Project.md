@@ -28,8 +28,8 @@ Una corta descripción del evento o detalles.
 2023-08-05
 14:22 (GMT-10) 🇨🇰
 15:22 (HADT) 🇺🇸
-17:22 (PDT) 🇺🇸 🇨🇦
-19:22 (GMT-5) 🇨🇴 🇪🇨
+17:22 (PDT) 🇺🇸🇨🇦
+19:22 (GMT-5) 🇨🇴🇪🇨
 20:22 (GMT-4) 🇨🇱
 
 2023-08-06
