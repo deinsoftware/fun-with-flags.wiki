@@ -42,21 +42,13 @@ Una corta descripción del evento o detalles.
 
 # El alcance del proyecto: Minimun Viable Product (MVP)
 
-Nuestro proyecto contará con varias etapas que se describen a profundidad en 
+Nuestro proyecto contará con varias etapas que se describen a profundidad en la lista de [Features](https://github.com/deinsoftware/fun-with-flags/wiki/Features) que hemos establecido como ruta de trabajo. Sin embargo, el alcance como MVP debe incluir las siguientes características.
 
-- [ ] create event (no login required)
-  - [ ] event local information
-  - [ ] list of countries
-  - [ ] date is optional
-- [ ] share the event on Twitter (no login required)
-- [ ] dark theme
-- [ ] mobile-first design
-- [ ] show the event with a slug (login required)
-- [ ] i18n on names and forms (labels + placeholders)
-- [x] mongo DB for users and event
-- [x] google login provider
+- Pagina web
+- Opción para crear y configurar un evento
+- Opción para compartir el evento o copiar la información al portapapeles
 
-El alcance del proyecto sería crear un MVP que tenga las siguientes características: una interfaz de usuario con un diseño innovador e interactivo, una base de datos para almacenar los productos y sus imágenes en 3D, una funcionalidad para acceder a la cámara del dispositivo y capturar el rostro del usuario, y una funcionalidad para comprar el producto o compartir la imagen con otros usuarios.
+Bajo esta premisa la persona que use nuestra aplicación podrá simplificar la divulgación de sus eventos sin importar la zona horaria.
 
 ---
 
