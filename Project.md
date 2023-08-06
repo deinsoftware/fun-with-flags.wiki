@@ -61,6 +61,8 @@ Bajo esta premisa la persona que use nuestra aplicación podrá simplificar la d
 | Maickol      | @maikcol#2796    | Trainee    | 
 | Camilo       | @equiman#0343    | Senior     | 
 
+--- 
+
 # Stack
 
 - Figma (mockups/diseño)
