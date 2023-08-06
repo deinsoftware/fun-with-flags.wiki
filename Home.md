@@ -33,6 +33,8 @@
 - https://stackoverflow.com/a/69961228/812915
 - https://medium.com/@EyeDin/time-and-time-zone-headaches-in-javascript-ae4d873a665d
 
-# Docs
+# Licenses
+
+Verify the license before adding a package to the project.
 
 - [Choose a License](https://choosealicense.com/licenses/)
