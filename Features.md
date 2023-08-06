@@ -36,6 +36,7 @@
 - [ ] home page with all events
 - [ ] filter options for events
 - [ ] share the event on LinkedIn
+- [ ] save to calendar
 
 # Won't have (this time)
 
