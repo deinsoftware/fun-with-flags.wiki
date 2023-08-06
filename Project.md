@@ -23,7 +23,7 @@ Título del evento
 Una corta descripción del evento o detalles.  
 📅 19:22 (GMT-5) 🇨🇴
 
-🔗 [https://youtube.com/evento](https://youtube.com/evento)
+🔗 https://twitch.tv/evento
 
 2023-08-05
 14:22 (GMT-10) 🇨🇰
