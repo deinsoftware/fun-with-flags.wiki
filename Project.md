@@ -13,12 +13,24 @@ Sin embargo, para los usuarios que se registre, tendrán beneficios adicionales:
  
 # El problema que se quiere solucionar con ejemplos
 
-La conversión de fechas y horas pueden llegar a ser bastante complejas. 
+La conversión de fechas y horas pueden llegar a ser bastante complejas. Cuando necesitas compartir un evento o una transmisión en vivo quieres que las personas de diferente locación a la tuya puedan asistir sin la necesidad de que hagan la conversion manualmente.
 
-Cuando necesitas compartir un evento o una transmisión en vivo quieres que las personas de diferente locación a la tuya puedan asistir y que para su comodidad tengan claro la fecha y hora del mismo dándoles la facilidad de que no tengan que hacer la conversion manualmente.
+Con nuestra aplicación los usuarios pueden configurar un evento con los datos de su país y luego puede proceder a seleccionar una lista de países y zonas horarias que le gustaría incluir al compartir su mensaje en redes sociales. La aplicación le entregara como resultado un template que puede usar como post para compartir su evento de forma rápida y amigable.
 
-El problema que se quiere solucionar es el de mejorar la experiencia de compra online y reducir las devoluciones. Muchas veces los usuarios no están seguros de cómo les quedará un producto o si se adaptará a su rostro o estilo. Esto puede generar insatisfacción, pérdida de tiempo y dinero, y una mala imagen para la marca. Con la aplicación de realidad aumentada, los usuarios podrán ver cómo les queda un producto antes de comprarlo, lo que les dará más confianza y seguridad. Por ejemplo, un usuario que quiera comprar unos lentes podrá ver cómo le queda en su cara, si le gusta el color, la forma, el material, etc.
-	---
+```
+2023-08-05
+14:22 (GMT-10) 🇨🇰
+15:22 (HADT) 🇺🇸
+17:22 (PDT) 🇺🇸 🇨🇦
+19:22 (GMT-5) 🇨🇴 🇪🇨
+20:22 (GMT-4) 🇨🇱
+
+2023-08-06
+02:22 (GMT+2) 🇪🇸
+09:22 (GMT+9) 🇯🇵
+```
+
+---
 
 # El alcance del proyecto: Minimun Viable Product (MVP)
 
