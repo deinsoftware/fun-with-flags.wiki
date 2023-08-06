@@ -20,7 +20,7 @@ Con nuestra aplicación los usuarios pueden configurar un evento con los datos d
 ```
 Título del evento
 
-Una corta descripción del evento o detalles.
+Una corta descripción del evento o detalles.  
 📅 19:22 (GMT-5) 🇨🇴
 
 🔗 [https://youtube.com/evento](https://youtube.com/evento)
